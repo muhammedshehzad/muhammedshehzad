@@ -32,17 +32,16 @@
 
 ## About Me
 
-I'm a **Flutter Developer at Cybrosys Technologies**, Kozhikode, Kerala — building production-grade **enterprise mobile applications** for Android and iOS, integrated with **Odoo ERP**.
+I build **production Flutter apps for Android and iOS**: business apps connected to **ERP backends and Firebase**, with real-time sync, offline support and native integrations, live on **Google Play and the App Store**.
 
-With close to **2 years of hands-on experience**, I work on real-world business apps used by internal teams and external clients — covering modules like Sales, Billing, POS, Kiosk, Attendance, Expenses, and Inventory.
+I'm a **Flutter Developer at Cybrosys Technologies**, Kozhikode, Kerala, since December 2024 (trainee until June 2025).
 
-- Currently at **Cybrosys Technologies** contributing to the [Mobo Open Source](https://github.com/mobo-open-source) suite of Odoo mobile apps
-- Full app lifecycle ownership — development → testing → deployment on **Play Store & App Store**
-- Experienced in **mobile-ERP integrations**, payment workflows, and WebView-based Odoo modules
-- Implemented **Dojo payment device integration** for Odoo POS
-- Write **test cases** and maintain production-level codebases
-- Work with **Figma** for UI design handoff and pixel-perfect implementation
-- Follow **MVVM architecture** with clean, scalable code
+- Built an **enterprise HR app**: geofenced attendance, leave, payslips, offline caching and full **Arabic RTL**
+- Built a **point-of-sale app** with **native Kotlin** integration to card-payment terminals
+- Built **Mobo Sales** (open source) with a compatibility layer for Odoo 17–20 and **1,300+ tests**
+- Integrate apps with **ERP systems like Odoo** (JSON-RPC, REST, websockets) and **Firebase** (Auth, Firestore, Cloud Messaging)
+- Real-time **WebRTC** voice and video calling
+- Own the full release cycle: signing, store listings, review and publishing
 
 ---
 
@@ -84,11 +83,9 @@ With close to **2 years of hands-on experience**, I work on real-world business 
 ### Flutter Developer — Cybrosys Technologies *(Dec 2024 – Present, trainee until Jun 2025)*
 > Kozhikode, Kerala · On-site
 
-- Building cross-platform business apps for Android & iOS within the **Mobo Open Source** ecosystem
-- Developing Odoo mobile extensions for **Sales, Billing & POS**
-- Implemented **Dojo payment device integration** for Odoo POS
-- Integrated **WebView-based Odoo modules** inside Flutter apps
-- Full app lifecycle: development → integration → testing → **Play Store & App Store deployment**
+- Building business apps for Android & iOS on **Odoo ERP and Firebase** backends, from first commit to store release
+- Enterprise HR, point-of-sale (card terminals via native Kotlin), and the open-source **Mobo** suite (Sales, Billing, Delivery)
+- Leading Mobo product demos for international clients
 
 ---
 
