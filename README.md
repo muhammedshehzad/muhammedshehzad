@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-shehzad-573094201/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhammedshehzad)
-[![Portfolio](https://img.shields.io/badge/Portfolio-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://muhammedshehzad.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-02569B?style=for-the-badge)](https://muhammedshehzad.github.io)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shehzadchechu7@gmail.com)
 
 <br/>
@@ -17,11 +17,11 @@
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-0553B1?style=flat-square&logo=flutter&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-455A64?style=flat-square&logo=databricks&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-0553B1?style=flat-square)
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-455A64?style=flat-square)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-009688?style=flat-square&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-009688?style=flat-square)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
@@ -53,23 +53,23 @@ I'm a **Flutter Developer at Cybrosys Technologies**, Kozhikode, Kerala, since D
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 
 ### Architecture & State Management
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-455A64?style=for-the-badge&logo=databricks&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-0553B1?style=for-the-badge&logo=flutter&logoColor=white)
-![Provider](https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-455A64?style=for-the-badge)
+![Riverpod](https://img.shields.io/badge/Riverpod-0553B1?style=for-the-badge)
+![Provider](https://img.shields.io/badge/Provider-02569B?style=for-the-badge)
 
 ### Backend, APIs & Real-time
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
 ![Odoo ERP](https://img.shields.io/badge/Odoo%20ERP-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 
 ### Local Databases
-![Hive](https://img.shields.io/badge/Hive-FF7043?style=for-the-badge&logo=hive&logoColor=white)
-![Isar](https://img.shields.io/badge/Isar-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Hive](https://img.shields.io/badge/Hive-FF7043?style=for-the-badge)
+![Isar](https://img.shields.io/badge/Isar-0175C2?style=for-the-badge)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### Testing, Design & Tools
-![Unit and Widget Tests](https://img.shields.io/badge/Unit%20and%20Widget%20Tests-2E7D32?style=for-the-badge&logo=flutter&logoColor=white)
+![Unit and Widget Tests](https://img.shields.io/badge/Unit%20and%20Widget%20Tests-2E7D32?style=for-the-badge)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
