@@ -15,16 +15,15 @@
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-0553B1?style=flat-square&logo=flutter&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-455A64?style=flat-square&logo=databricks&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Provider](https://img.shields.io/badge/Provider-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Hive](https://img.shields.io/badge/Hive-FF7043?style=flat-square&logo=hive&logoColor=white)
-![Isar](https://img.shields.io/badge/Isar-0175C2?style=flat-square&logo=dart&logoColor=white)
-![SQFlite](https://img.shields.io/badge/SQFlite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![MVVM](https://img.shields.io/badge/MVVM-6DB33F?style=flat-square&logo=databricks&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </div>
 
@@ -36,12 +35,12 @@ I build **production Flutter apps for Android and iOS**: business apps connected
 
 I'm a **Flutter Developer at Cybrosys Technologies**, Kozhikode, Kerala, since December 2024 (trainee until June 2025).
 
-- Built an **enterprise HR app**: geofenced attendance, leave, payslips, offline caching and full **Arabic RTL**
-- Built a **point-of-sale app** with **native Kotlin** integration to card-payment terminals
-- Built **Mobo Sales** (open source) with a compatibility layer for Odoo 17–20 and **1,300+ tests**
-- Integrate apps with **ERP systems like Odoo** (JSON-RPC, REST, websockets) and **Firebase** (Auth, Firestore, Cloud Messaging)
-- Real-time **WebRTC** voice and video calling
-- Own the full release cycle: signing, store listings, review and publishing
+- Built an **enterprise HR app**: geofenced attendance, leave, payslips, salary advances, offline support and full **Arabic RTL**
+- Built a **point-of-sale app** with **native Kotlin** that sends sales and refunds to card-payment terminals
+- Built **Mobo Sales** (open source): 800+ downloads, one codebase for Odoo 17 to 20 and **1,390+ tests**
+- Created **Mobo Discuss** (launching soon): team chat with **WebRTC** voice and video calls, screen sharing, encrypted push and 1,290+ tests
+- Built the **Mobo KPI Dashboard** from scratch: a chart editor with live preview and 870+ tests
+- Took **15+ apps** through Google Play and App Store review: signing, store listings, review fixes and publishing
 
 ---
 
@@ -50,27 +49,31 @@ I'm a **Flutter Developer at Cybrosys Technologies**, Kozhikode, Kerala, since D
 ### Mobile Development
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 
 ### Architecture & State Management
-![MVVM](https://img.shields.io/badge/MVVM-6DB33F?style=for-the-badge&logo=databricks&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-455A64?style=for-the-badge&logo=databricks&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-0553B1?style=for-the-badge&logo=flutter&logoColor=white)
 ![Provider](https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-### Backend & APIs
+### Backend, APIs & Real-time
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Odoo](https://img.shields.io/badge/Odoo%20ERP-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
+![Odoo ERP](https://img.shields.io/badge/Odoo%20ERP-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 
 ### Local Databases
-![Isar](https://img.shields.io/badge/Isar-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Hive](https://img.shields.io/badge/Hive-FF7043?style=for-the-badge&logo=hive&logoColor=white)
-![SQFlite](https://img.shields.io/badge/SQFlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Isar](https://img.shields.io/badge/Isar-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### Design & Tools
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+### Testing, Design & Tools
+![Unit and Widget Tests](https://img.shields.io/badge/Unit%20and%20Widget%20Tests-2E7D32?style=for-the-badge&logo=flutter&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ### Deployment
 ![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)
@@ -80,50 +83,60 @@ I'm a **Flutter Developer at Cybrosys Technologies**, Kozhikode, Kerala, since D
 
 ## Experience
 
-### Flutter Developer — Cybrosys Technologies *(Dec 2024 – Present, trainee until Jun 2025)*
+### Flutter Developer, Cybrosys Technologies *(Dec 2024 – Present, trainee until Jun 2025)*
 > Kozhikode, Kerala · On-site
 
-- Building business apps for Android & iOS on **Odoo ERP and Firebase** backends, from first commit to store release
-- Enterprise HR, point-of-sale (card terminals via native Kotlin), and the open-source **Mobo** suite (Sales, Billing, Delivery)
-- Leading Mobo product demos for international clients
+- Build business apps for Android and iOS on **ERP and Firebase** backends, from first commit to store release
+- Work across an enterprise HR app, a card-terminal point-of-sale app and the open-source **Mobo** suite
+- Presented Mobo in **45+ live product demos** for international clients, and built six Flutter concept apps for specific clients
 
 ---
 
 ### Freelance Flutter Developer *(Aug 2024 – Dec 2024)*
 
-- Designed and developed a **Masjid Donation Management App** — Figma design to Firebase-backed deployment
+- Designed and built a **donation management app** for a local masjid with Flutter and Firebase; still in use
 
 ---
 
-### Flutter Intern — Zoople Technologies *(May 2024 – Aug 2024)*
+### Flutter Intern, Zoople Technologies *(May 2024 – Aug 2024)*
 
 ---
 
 ## Featured Projects
 
+### [Finance Tracker](https://github.com/muhammedshehzad/Finance-Tracker) *(personal project)*
 
-### [Mobo Sales](https://github.com/mobo-open-source/mobo_sales)
+[![Build](https://github.com/muhammedshehzad/Finance-Tracker/actions/workflows/android.yml/badge.svg)](https://github.com/muhammedshehzad/Finance-Tracker/actions/workflows/android.yml)
 
-Empowers sales teams with real-time Odoo Sales integration — manage orders, customers, and products on the go.
+An Android expense tracker that keeps its data on the phone. A native Kotlin listener picks up UPI payments from notifications, and receipts are read with on-device OCR or Gemini. 140+ tests, checked and built with GitHub Actions on every push to main.
 
-`Flutter` `Odoo API` `Dart` `Clean Architecture`
+`Flutter` `Riverpod` `SQLite` `Kotlin` `Gemini` `GitHub Actions`
+
+---
+
+### [Mobo Sales](https://github.com/mobo-open-source/mobo_sales) *(built at Cybrosys)*
+
+Quotations, invoices, payments, deliveries and stock for sales teams, with signature capture, barcode lookup and business card scanning. Works with Odoo 17 to 20 from one codebase. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.cybrosys.mobo_sales).
+
+`Flutter` `Provider` `Odoo API` `1,390+ tests`
+
+---
+
+### [Mobo Delivery](https://github.com/mobo-open-source/mobo_delivery) *(contributor)*
+
+Delivery app for drivers and warehouse staff. I worked on the multi-stop route planner, lot and serial number editing, and offline sync conflicts.
+
+`Flutter` `BLoC` `Maps` `Offline sync`
 
 ---
 
 ### [Mobo Billing](https://github.com/mobo-open-source/mobo_billing) *(contributor)*
 
-Contributed to invoicing and billing for Odoo with seamless synchronisation to the core ERP system.
+Invoicing, credit notes and payments for Odoo.
 
-`Flutter` `Odoo RPC` `Provider` `Dart`
+`Flutter` `Provider` `Odoo RPC`
 
----
-
-
-### [Finance Tracker](https://github.com/muhammedshehzad/Finance-Tracker)
-
-Personal finance tracker for Android — adds expenses from UPI screenshots, voice notes, payment notifications and bank SMS, with budgets, savings goals and insights.
-
-`Flutter` `Dart` `Gemini` `Google Drive`
+<sub>The Mobo apps belong to Cybrosys Technologies' open-source suite (Apache 2.0). I work on them as part of my job, and many commits there are made through shared team accounts.</sub>
 
 ---
 
